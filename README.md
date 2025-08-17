@@ -19,7 +19,8 @@ This app allows users to **draw shapes, use a brush, erase, change colors, and s
 ## 🖼️ Demo  
 ![Demo Image](./draw.png)  
 
-🔗 **Live Demo:** [Click Here](https://your-demo-link.com)  
+🔗 **Live Demo:** 
+https://jigeeshaganta.github.io/DrawingApp/
 
 ---
 
